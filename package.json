@@ -1,0 +1,12 @@
+{
+  "name": "amer-karim-isotopes-and-atomic-structure",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Isotopes and atomic structure by Amer Karim: protons, neutrons and electrons, the relative atomic mass from abundances, the shell arrangement, the outer electrons and the period",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "author": "Amer Karim"
+}
